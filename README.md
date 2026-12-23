@@ -160,4 +160,4 @@ Built on [CHAMP](https://github.com/chvmp/champ) by Juan Miguel Jimeno. The `go2
 
 ## License
 
-Vendored third-party code keeps its own license: CHAMP is BSD-3-Clause (`src/champ/LICENSE`), and `go2_description` / `go2_config` are BSD per their `package.xml`.
+Apache-2.0, see [LICENSE](LICENSE). Vendored third-party code keeps its own license: CHAMP is BSD-3-Clause (`src/champ/LICENSE`), and `go2_description` / `go2_config` are BSD per their `package.xml`.
